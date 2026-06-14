@@ -1,0 +1,9 @@
+venv
+__pycache__
+.env
+uploads
+chroma_db
+.git
+.vscode
+.idea
+*.pyc
